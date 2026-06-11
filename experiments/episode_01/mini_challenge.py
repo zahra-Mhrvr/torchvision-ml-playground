@@ -59,7 +59,7 @@ print(labels.tolist())
 # --------------------------------------------------
 # Step 7: Visualize the images
 # --------------------------------------------------
-
+#images = images * 0.5 + 0.5
 grid = vutils.make_grid(
     images,
     nrow=4

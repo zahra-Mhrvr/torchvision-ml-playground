@@ -51,7 +51,7 @@ print(f"Min: {images.min()} Max: {images.max()}") #print(minimages.min())
 
 
 
-
+images = images * 0.5 + 0.5
 grid = vutils.make_grid(images, nrow=4)
 
 plt.figure(figsize=(8, 8))
