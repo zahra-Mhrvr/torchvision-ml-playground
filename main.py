@@ -6,6 +6,7 @@ from src.data.dataloader import (
     train_loader,
     test_loader
 )
+from src.models.resnet import model
 
 #print(train_transforms)
 #print()
@@ -17,13 +18,13 @@ def main():
 
     images, labels = next(iter(train_loader))
 
-    print(images.shape)
-    print(labels.shape)
+    #print(images.shape)
+    #print(labels.shape)
 
     images, labels = next(iter(test_loader))
 
-    print(images.shape)
-    print(labels.shape)
+    #print(images.shape)
+    #print(labels.shape)
 
 """
 print(len(train_data))
@@ -35,5 +36,6 @@ image, label = train_data[0]
 print(image.shape)
 print(label)
 """
+print(model.fc)
 if __name__ == "__main__":
     main()
